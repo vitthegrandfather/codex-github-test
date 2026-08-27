@@ -1,6 +1,6 @@
-# Sum Test
+# Arithmetic Tests
 
-A minimal Node.js project that exports a `sum(a, b)` function.
+A minimal Node.js project that exports `sum(a, b)` and `multiply(a, b)` functions.
 
 ## Run tests
 
